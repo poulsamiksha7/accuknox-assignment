@@ -20,4 +20,5 @@ from signals_demo import views
 
 urlpatterns = [
     path('test/', views.test_signal),
+    path('test_transaction/', views.test_transaction)
 ]
